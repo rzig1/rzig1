@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-labelledby="t d">
+<title id="t">GitHub stats for rzig1</title>
+<desc id="d">240 contributions in the last year, 220 commits, 11 stars, 0 pull requests, current streak 1 day, longest streak 6 days. Top languages: Java 32%, HTML 25%, JavaScript 18%, PHP 7%, CSS 5%, Other 14%.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1e2a4a"/></pattern>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="langclip"><rect x="24" y="352" height="14" width="0"><animate attributeName="width" from="0" to="812" dur="1.4s" begin=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".6 0 .2 1"/></rect></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;} .mono{font-family:'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ring{to{stroke-dashoffset:var(--to)}}
+.t{opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+.b{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .6s cubic-bezier(.3,1.3,.5,1) forwards}
+.ic{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
+</style>
+<rect width="860" height="430" rx="20" fill="url(#bg)"/>
+<rect width="860" height="430" rx="20" fill="url(#dots)"/>
+<rect x=".5" y=".5" width="859" height="429" rx="20" fill="none" stroke="#1e2a4a"/>
+<text x="24" y="36" class="mono" font-size="13" fill="#94a3b8">// github, by the numbers</text>
+<text x="836" y="36" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">updated 2026-12-26</text>
+<g class="t" style="animation-delay:0.10s"><rect x="24.0" y="54" width="152.8" height="84" rx="14" fill="#0f172a" stroke="#1e2a4a"/><g transform="translate(154.8,76)"><g class="ic"><path d="M0,-9 C1,-1 1,-1 9,0 C1,1 1,1 0,9 C-1,1 -1,1 -9,0 C-1,-1 -1,-1 0,-9Z" fill="#38bdf8"/></g></g><text x="40.0" y="98" font-size="30" font-weight="800" fill="#f1f5f9">240</text><text x="40.0" y="122" class="mono" font-size="11" fill="#94a3b8">contributions / yr</text></g>
+<g class="t" style="animation-delay:0.18s"><rect x="188.8" y="54" width="152.8" height="84" rx="14" fill="#0f172a" stroke="#1e2a4a"/><g transform="translate(319.6,76)"><g class="ic"><rect x="-6.5" y="-6.5" width="13" height="13" rx="3" fill="none" stroke="#fb7185" stroke-width="2.5"/></g></g><text x="204.8" y="98" font-size="30" font-weight="800" fill="#f1f5f9">220</text><text x="204.8" y="122" class="mono" font-size="11" fill="#94a3b8">commits / yr</text></g>
+<g class="t" style="animation-delay:0.26s"><rect x="353.6" y="54" width="152.8" height="84" rx="14" fill="#0f172a" stroke="#1e2a4a"/><g transform="translate(484.4,76)"><g class="ic"><polygon points="0,-8 7.5,6 -7.5,6" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/></g></g><text x="369.6" y="98" font-size="30" font-weight="800" fill="#f1f5f9">0</text><text x="369.6" y="122" class="mono" font-size="11" fill="#94a3b8">pull requests</text></g>
+<g class="t" style="animation-delay:0.34s"><rect x="518.4" y="54" width="152.8" height="84" rx="14" fill="#0f172a" stroke="#1e2a4a"/><g transform="translate(649.2,76)"><g class="ic"><circle r="7" fill="none" stroke="#a78bfa" stroke-width="2.5"/></g></g><text x="534.4" y="98" font-size="30" font-weight="800" fill="#f1f5f9">11</text><text x="534.4" y="122" class="mono" font-size="11" fill="#94a3b8">stars earned</text></g>
+<g class="t" style="animation-delay:0.42s"><rect x="683.2" y="54" width="152.8" height="84" rx="14" fill="#0f172a" stroke="#1e2a4a"/><g transform="translate(814.0,76)"><g class="ic"><rect x="-6.5" y="-6.5" width="13" height="13" rx="3" fill="none" stroke="#34d399" stroke-width="2.5"/></g></g><text x="699.2" y="98" font-size="30" font-weight="800" fill="#f1f5f9">38</text><text x="699.2" y="122" class="mono" font-size="11" fill="#94a3b8">public repos</text></g>
+<text x="24" y="170" font-size="14" font-weight="700" fill="#f1f5f9">Contributions per week</text><text x="560" y="170" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">last 52 weeks · all repos</text>
+<path class="b" style="animation-delay:0.400s" d="M25.00,300 V293.26 Q25.00,290.26 28.00,290.26 H30.31 Q33.31,290.26 33.31,293.26 V300Z" fill="#38bdf8" fill-opacity="0.50"/>
+<path class="b" style="animation-delay:0.445s" d="M55.92,300 V283.52 Q55.92,280.52 58.92,280.52 H61.23 Q64.23,280.52 64.23,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:0.460s" d="M66.23,300 V259.17 Q66.23,256.17 69.23,256.17 H71.54 Q74.54,256.17 74.54,259.17 V300Z" fill="#38bdf8" fill-opacity="0.67"/>
+<path class="b" style="animation-delay:0.475s" d="M76.54,300 V278.65 Q76.54,275.65 79.54,275.65 H81.85 Q84.85,275.65 84.85,278.65 V300Z" fill="#38bdf8" fill-opacity="0.57"/>
+<path class="b" style="animation-delay:0.490s" d="M86.85,300 V259.17 Q86.85,256.17 89.85,256.17 H92.15 Q95.15,256.17 95.15,259.17 V300Z" fill="#38bdf8" fill-opacity="0.67"/>
+<path class="b" style="animation-delay:0.505s" d="M97.15,300 V200.74 Q97.15,197.74 100.15,197.74 H102.46 Q105.46,197.74 105.46,200.74 V300Z" fill="#38bdf8" fill-opacity="0.95"/>
+<path class="b" style="animation-delay:0.520s" d="M107.46,300 V288.39 Q107.46,285.39 110.46,285.39 H112.77 Q115.77,285.39 115.77,288.39 V300Z" fill="#38bdf8" fill-opacity="0.52"/>
+<path class="b" style="animation-delay:0.535s" d="M117.77,300 V278.65 Q117.77,275.65 120.77,275.65 H123.08 Q126.08,275.65 126.08,278.65 V300Z" fill="#38bdf8" fill-opacity="0.57"/>
+<path class="b" style="animation-delay:0.565s" d="M138.38,300 V283.52 Q138.38,280.52 141.38,280.52 H143.69 Q146.69,280.52 146.69,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:0.595s" d="M159.00,300 V234.83 Q159.00,231.83 162.00,231.83 H164.31 Q167.31,231.83 167.31,234.83 V300Z" fill="#38bdf8" fill-opacity="0.78"/>
+<path class="b" style="animation-delay:0.625s" d="M179.62,300 V268.91 Q179.62,265.91 182.62,265.91 H184.92 Q187.92,265.91 187.92,268.91 V300Z" fill="#38bdf8" fill-opacity="0.62"/>
+<path class="b" style="animation-delay:0.640s" d="M189.92,300 V278.65 Q189.92,275.65 192.92,275.65 H195.23 Q198.23,275.65 198.23,278.65 V300Z" fill="#38bdf8" fill-opacity="0.57"/>
+<path class="b" style="animation-delay:0.655s" d="M200.23,300 V249.43 Q200.23,246.43 203.23,246.43 H205.54 Q208.54,246.43 208.54,249.43 V300Z" fill="#38bdf8" fill-opacity="0.71"/>
+<path class="b" style="animation-delay:0.670s" d="M210.54,300 V298.13 Q210.54,295.13 213.54,295.13 H215.85 Q218.85,295.13 218.85,298.13 V300Z" fill="#38bdf8" fill-opacity="0.47"/>
+<path class="b" style="animation-delay:0.700s" d="M231.15,300 V283.52 Q231.15,280.52 234.15,280.52 H236.46 Q239.46,280.52 239.46,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:0.715s" d="M241.46,300 V283.52 Q241.46,280.52 244.46,280.52 H246.77 Q249.77,280.52 249.77,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:0.745s" d="M262.08,300 V288.39 Q262.08,285.39 265.08,285.39 H267.38 Q270.38,285.39 270.38,288.39 V300Z" fill="#38bdf8" fill-opacity="0.52"/>
+<path class="b" style="animation-delay:0.760s" d="M272.38,300 V191.00 Q272.38,188.00 275.38,188.00 H277.69 Q280.69,188.00 280.69,191.00 V300Z" fill="#38bdf8" fill-opacity="1.00"/>
+<path class="b" style="animation-delay:0.775s" d="M282.69,300 V293.26 Q282.69,290.26 285.69,290.26 H288.00 Q291.00,290.26 291.00,293.26 V300Z" fill="#38bdf8" fill-opacity="0.50"/>
+<path class="b" style="animation-delay:0.955s" d="M406.38,300 V293.26 Q406.38,290.26 409.38,290.26 H411.69 Q414.69,290.26 414.69,293.26 V300Z" fill="#38bdf8" fill-opacity="0.50"/>
+<path class="b" style="animation-delay:0.970s" d="M416.69,300 V283.52 Q416.69,280.52 419.69,280.52 H422.00 Q425.00,280.52 425.00,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:1.000s" d="M437.31,300 V283.52 Q437.31,280.52 440.31,280.52 H442.62 Q445.62,280.52 445.62,283.52 V300Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path class="b" style="animation-delay:1.015s" d="M447.62,300 V254.30 Q447.62,251.30 450.62,251.30 H452.92 Q455.92,251.30 455.92,254.30 V300Z" fill="#38bdf8" fill-opacity="0.69"/>
+<path class="b" style="animation-delay:1.030s" d="M457.92,300 V293.26 Q457.92,290.26 460.92,290.26 H463.23 Q466.23,290.26 466.23,293.26 V300Z" fill="#38bdf8" fill-opacity="0.50"/>
+<path class="b" style="animation-delay:1.060s" d="M478.54,300 V244.57 Q478.54,241.57 481.54,241.57 H483.85 Q486.85,241.57 486.85,244.57 V300Z" fill="#38bdf8" fill-opacity="0.74"/>
+<path class="b" style="animation-delay:1.075s" d="M488.85,300 V229.96 Q488.85,226.96 491.85,226.96 H494.15 Q497.15,226.96 497.15,229.96 V300Z" fill="#38bdf8" fill-opacity="0.81"/>
+<path class="b" style="animation-delay:1.090s" d="M499.15,300 V205.61 Q499.15,202.61 502.15,202.61 H504.46 Q507.46,202.61 507.46,205.61 V300Z" fill="#38bdf8" fill-opacity="0.93"/>
+<path class="b" style="animation-delay:1.105s" d="M509.46,300 V264.04 Q509.46,261.04 512.46,261.04 H514.77 Q517.77,261.04 517.77,264.04 V300Z" fill="#38bdf8" fill-opacity="0.64"/>
+<path class="b" style="animation-delay:1.120s" d="M519.77,300 V288.39 Q519.77,285.39 522.77,285.39 H525.08 Q528.08,285.39 528.08,288.39 V300Z" fill="#38bdf8" fill-opacity="0.52"/>
+<path class="b" style="animation-delay:1.135s" d="M530.08,300 V225.09 Q530.08,222.09 533.08,222.09 H535.38 Q538.38,222.09 538.38,225.09 V300Z" fill="#38bdf8" fill-opacity="0.83"/>
+<path class="b" style="animation-delay:1.165s" d="M550.69,300 V264.04 Q550.69,261.04 553.69,261.04 H556.00 Q559.00,261.04 559.00,264.04 V300Z" fill="#38bdf8" fill-opacity="0.64"/>
+<text class="t" style="animation-delay:1.3s" x="276.5" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#cbd5e1">peak 23</text>
+<line x1="24" y1="300.5" x2="560" y2="300.5" stroke="#1e2a4a"/><text x="24" y="318" class="mono" font-size="10.5" fill="#94a3b8">a year ago</text><text x="560" y="318" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">this week</text>
+<g class="t" style="animation-delay:.6s"><rect x="584" y="154" width="252" height="166" rx="14" fill="#0f172a" stroke="#1e2a4a"/><circle cx="708" cy="228" r="54" fill="none" stroke="#1e2a4a" stroke-width="9"/><circle cx="708" cy="228" r="54" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 708 228)" stroke-dasharray="339.3" stroke-dashoffset="339.3" style="--to:282.7;animation:ring 1.6s cubic-bezier(.6,0,.2,1) forwards 1s"/><g transform="translate(746.9,189.1)"><g class="ic"><path d="M0,-9 C1,-1 1,-1 9,0 C1,1 1,1 0,9 C-1,1 -1,1 -9,0 C-1,-1 -1,-1 0,-9Z" fill="#fbbf24"/></g></g><text x="708" y="236" text-anchor="middle" font-size="34" font-weight="800" fill="#f1f5f9">1</text><text x="708" y="254" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">day streak</text><text x="708" y="306" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">longest · 6 days</text></g>
+<text x="24" y="342" font-size="14" font-weight="700" fill="#f1f5f9">Languages across my repos</text><text x="836" y="342" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">by code size</text>
+<g clip-path="url(#langclip)">
+<path d="M28.00,352 H278.26 Q278.26,352 278.26,352 V366 Q278.26,366 278.26,366 H28.00 Q24.00,366 24.00,362 V356 Q24.00,352 28.00,352Z" fill="#38bdf8"/>
+<path d="M280.26,352 H480.47 Q480.47,352 480.47,352 V366 Q480.47,366 480.47,366 H280.26 Q280.26,366 280.26,366 V352 Q280.26,352 280.26,352Z" fill="#fb7185"/>
+<path d="M482.47,352 H625.46 Q625.46,352 625.46,352 V366 Q625.46,366 625.46,366 H482.47 Q482.47,366 482.47,366 V352 Q482.47,352 482.47,352Z" fill="#fbbf24"/>
+<path d="M627.46,352 H682.90 Q682.90,352 682.90,352 V366 Q682.90,366 682.90,366 H627.46 Q627.46,366 627.46,366 V352 Q627.46,352 627.46,352Z" fill="#a78bfa"/>
+<path d="M684.90,352 H724.67 Q724.67,352 724.67,352 V366 Q724.67,366 724.67,366 H684.90 Q684.90,366 684.90,366 V352 Q684.90,352 684.90,352Z" fill="#34d399"/>
+<path d="M726.67,352 H832.00 Q836.00,352 836.00,356 V362 Q836.00,366 832.00,366 H726.67 Q726.67,366 726.67,366 V352 Q726.67,352 726.67,352Z" fill="#64748b"/>
+</g>
+<g class="t" style="animation-delay:1.60s"><rect x="24.0" y="386" width="10" height="10" rx="3" fill="#38bdf8"/><text x="40.0" y="396" font-size="12.5" fill="#cbd5e1">Java <tspan class="mono" fill="#94a3b8">31.7%</tspan></text></g>
+<g class="t" style="animation-delay:1.68s"><rect x="131.6" y="386" width="10" height="10" rx="3" fill="#fb7185"/><text x="147.6" y="396" font-size="12.5" fill="#cbd5e1">HTML <tspan class="mono" fill="#94a3b8">25.0%</tspan></text></g>
+<g class="t" style="animation-delay:1.76s"><rect x="239.2" y="386" width="10" height="10" rx="3" fill="#fbbf24"/><text x="255.2" y="396" font-size="12.5" fill="#cbd5e1">JavaScript <tspan class="mono" fill="#94a3b8">17.8%</tspan></text></g>
+<g class="t" style="animation-delay:1.84s"><rect x="388.2" y="386" width="10" height="10" rx="3" fill="#a78bfa"/><text x="404.2" y="396" font-size="12.5" fill="#cbd5e1">PHP <tspan class="mono" fill="#94a3b8">6.9%</tspan></text></g>
+<g class="t" style="animation-delay:1.92s"><rect x="481.3" y="386" width="10" height="10" rx="3" fill="#34d399"/><text x="497.3" y="396" font-size="12.5" fill="#cbd5e1">CSS <tspan class="mono" fill="#94a3b8">5.0%</tspan></text></g>
+<g class="t" style="animation-delay:2.00s"><rect x="574.4" y="386" width="10" height="10" rx="3" fill="#64748b"/><text x="590.4" y="396" font-size="12.5" fill="#cbd5e1">Other <tspan class="mono" fill="#94a3b8">13.6%</tspan></text></g>
+</svg>
